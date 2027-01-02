@@ -50,7 +50,7 @@ export class LoginPage implements OnInit {
     if (user) {
       this.router.navigateByUrl('/home', { replaceUrl: true });
     } else {
-      this.showAlert('Falha no registro', 'Tente novamente!');
+      this.showAlert('Falha no login', 'Verifique seu email e senha e tente novamente!');
     }
   }
   async showAlert(header, message) {
